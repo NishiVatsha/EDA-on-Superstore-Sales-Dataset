@@ -77,5 +77,5 @@ Superstore-Sales-Analysis/
 ## Author
 **Nishi Vatsha**
 
-B.Tech – Computer Science and Engineering
+B.Tech – Computer Science and Engineering (Specialization in Data Science).
 
